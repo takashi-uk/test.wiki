@@ -19,20 +19,20 @@ Jest can mock data and functions as well for test cases. As well as mocking ther
 
 There are also quite a lot CLI tools in Jest which make running tests and seeing test outputs simpler - 
 
-![image.png](/.attachments/image-56555dd2-745c-4549-aa72-0983b291e530.png)
+![image.png](https://takashimigrationtest.blob.core.windows.net/wiki-attachments/682bc719-5bd4-403c-a7f8-bba2f23d9e97.png)
 
 ## Writing an assertion Unit test
 
 A unit test is basically just a test of a component or function by itself, without the need for any mocking or other functionality. Basically most tests won't be unit tests, but it is good to know about.
 
 We have a function in App.js which adds 2 numbers together, and we want to test that for some reason.
-![image.png](/.attachments/image-5dcc899b-95c7-4afe-9993-62273a3e91ba.png)
+![image.png](https://takashimigrationtest.blob.core.windows.net/wiki-attachments/0bdc9a82-c84f-4ad9-b7e5-231b357e9902.png)
 We need to make sure to add the _export_ tag to the function so we can import it in App.test.js.
-![image.png](/.attachments/image-882776db-0b37-47bc-91af-2a75a4ba878e.png)
+![image.png](https://takashimigrationtest.blob.core.windows.net/wiki-attachments/f1ef0ce7-5627-49c2-b37d-b7fa4c7290e0.png)
 Here we have imported the function and written a test called "Add Test" to assert that adding 1 and 2 is equal to 3 in our function. The code should be pretty self-explanatory and the test passes.
 
 To even run the test in the first place we run `npm test` but we should define what `npm test` even means - We can do this in `package.json` and specify what Jest command to call when we test. There are a lot of different arguments, but `jest --watchAll` just runs all our tests so that is a good shout.
-![image.png](/.attachments/image-4fc9476c-6051-4a03-9810-1aaeca20b86e.png)
+![image.png](https://takashimigrationtest.blob.core.windows.net/wiki-attachments/11030d1d-2b11-4abc-8922-cd781a029452.png)
 
 ## Snapshot testing example
 
